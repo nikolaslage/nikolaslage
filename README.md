@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/capa-dark.svg">
-  <img src="./assets/capa-light.svg" width="100%" alt="Níkolas Lage. Direito, tecnologia e dados.">
-</picture>
+<img src="./assets/capa-dark.svg" width="100%" alt="Níkolas Lage. Direito, tecnologia e dados.">
 
 <br>
 
@@ -26,10 +23,7 @@ Pelo presente README, **Níkolas Lage**, advogado (OAB/MG 170.535) e cientista d
 
 Leia de baixo para cima, como em um `git log --graph`. Os ramos abertos no topo são os que seguem ativos hoje.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/historico-dark.svg">
-  <img src="./assets/historico-light.svg" width="100%" alt="Histórico profissional de Níkolas Lage em forma de grafo de commits, de 2010 até hoje. A versão em texto está logo abaixo.">
-</picture>
+<img src="./assets/historico-dark.svg" width="100%" alt="Histórico profissional de Níkolas Lage em forma de grafo de commits, de 2010 até hoje. A versão em texto está logo abaixo.">
 
 <details>
 <summary>Ver o histórico em texto</summary>
